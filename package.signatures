@@ -1,0 +1,144 @@
+--IDIRECT_SIG_BEGIN--
+Name: postinstall.sh
+Comment: Signature of file '/tmp/pkgTempDir.d8d02l9qvd/postinstall.sh.sha512'
+Type: IDIRECT_SIG_RSA_SHA512
+Signer: CN = iDirect_Corporate_Key_2006, C = US, ST = VA, O = iDirect, OU = CM
+/os4sIN3s2d46Oktzn2ACby5aoN4uADsR8By97jLSobd12gKs4wWJ18HPIHEvKMKHncAHk.gXxbSqx9
+gDmrV8o.PFtIpHvIWwu3fOqf.1sIq09jJFz5.rr2qNk7vQa4CUz2t.B7r9zFFtOVmy88b4M6M/voTRq
+oTfg4QCQ4uPKhoDY9JGRnAJHlUhIbKx.4skIAr4vYK1r8dEdJIPtUZbfvMTIId5BDvgsr5LJN8DIfWL
+PG6CqB6YfgQ/ZuUD5WC.foFOy0iCx0YaDGyvoKUuSK.ABKfnkdGH/Eccfbu3oP3lC1LwUKXM15gyI4S
+QdO4wrxWdp9HaJ7CBCTNUIh4BC
+
+--IDIRECT_SIG_END--
+--IDIRECT_SIG_BEGIN--
+Name: version
+Comment: Signature of file '/tmp/pkgTempDir.d8d02l9qvd/version.sha512'
+Type: IDIRECT_SIG_RSA_SHA512
+Signer: CN = iDirect_Corporate_Key_2006, C = US, ST = VA, O = iDirect, OU = CM
+1LYq8/6MJNPRogjlX7hko77XV2H85ltfKQ/nYm3K9RVy/5oJ5WMbQ/Gqcvk4yzKBe3gmdxhyZyXvIT9
+uRiOv7syOkCIPLVFByOqtvGDj9vlaZ.cGnEzNLse2F58PbT/tokRM07ieWXw.0myTW5R8cK9h4nC5J2
+OdxQw6SkNdgWjN9FgHJd6n8gG.XabclI2HM2yLYETLi9p5abv70YW5JudePlV95ggJxAsEXvA6lAs08
+lJbe7v0HJjJI..eY48zxLijbUN/gzTxBiavh7y.7f0rTGMiw4K2R7oQF3ygQCmUAUIJYQN/h63cMqLs
+PnrZMZAI9LKSLFQiCAZLbj/r2K
+
+--IDIRECT_SIG_END--
+--IDIRECT_SIG_BEGIN--
+Name: updateuboot.sh
+Comment: Signature of file '/tmp/pkgTempDir.d8d02l9qvd/updateuboot.sh.sha512'
+Type: IDIRECT_SIG_RSA_SHA512
+Signer: CN = iDirect_Corporate_Key_2006, C = US, ST = VA, O = iDirect, OU = CM
+/FC.Ju/XwkpVZOojhmDNoNGc8Lf4v6mGyydWKcAwXLeyefRyUq4KGfjUSiLgr8II0xFmLIijAm5pdTr
+WyJS5jd8VWsZFg/sSrB1fPHzAnWDo1nWa8AM7A9VpQXpXAj1vQCClNNTWcSVDWFiESfjaMPHVk9/ICs
+guQYfLhKS76ZVp.mzOcDJeGr1.vWZeO4UiPmByGHYNaJ/zabWHUETsjTKZ5TiyspOaAY4iybT9OV2l/
+HZt/jkeh3zIRj72BcgkYXnOo75GE3Gbk28ODV0zKyXkgCNbO/pIFaFTimSgAW7v../76kU/f8rXElE2
+NvUshTtmKa7TS3UCEUHVX6il4I
+
+--IDIRECT_SIG_END--
+--IDIRECT_SIG_BEGIN--
+Name: idirect-release
+Comment: Signature of file '/tmp/pkgTempDir.d8d02l9qvd/idirect-release.sha512'
+Type: IDIRECT_SIG_RSA_SHA512
+Signer: CN = iDirect_Corporate_Key_2006, C = US, ST = VA, O = iDirect, OU = CM
+/4m5vpuNcO1VnaMBtbY/uR2BXvSfj8DPiyClPVVmMPua3FbEC5MhaujZ8pFoj.CESIi/H1SGGSg2Ygw
+wwgxP7QdSuV/NdGvB96HHMvpb2epZJpDBRyu7oXCKfGyAfKEeKAZXOZ6ghwtauwydraK4uFk2KX6Glf
+Q7UDVywJpYHagQGrs/60vmi1KUQx8oKCafkdByxroOO9EtR.QNCbyyRslvvY6e0QHUo/Cus32rF2hw8
+1wvWjFxFTJp32SxYqkZgH6EY2YZ4zPUBC4Zz4Cn7nq.VHk/2RcZP2O5AMzXN.AopHAIuaKHrhvxJUGq
+QbPXU1X92Vjl.e5KE3Z/Uob7CJ
+
+--IDIRECT_SIG_END--
+--IDIRECT_SIG_BEGIN--
+Name: install_file_map
+Comment: Signature of file '/tmp/pkgTempDir.d8d02l9qvd/install_file_map.sha512'
+Type: IDIRECT_SIG_RSA_SHA512
+Signer: CN = iDirect_Corporate_Key_2006, C = US, ST = VA, O = iDirect, OU = CM
+/9IaLkWLdqL8SW6FQVRPK1R0851NQyfKkryo/rRyyO7Xv17pcBRygmNLwzpc3wT4mrYWgymaevu3fJj
+7deAbg2R3rqL0ew2WxPgjAF/Om4xly1spc/PDWPF9lEMA4RVdOyRypbwGC1UZQpAN/6cBdxAL5cexGo
+b.7dzgxP1dJsAnMIUbRHsLFi6K8Id4NHzQpGiZTHFamE08Xzu.ncQehqJhnt9ZvvERjtwJ.bi.dv9qA
+UPRFPqohAgLfwhcYjg23Q4Cb5MjaWeXm5F106SbyqScs6vOd2MnSTOfI46.2Rtj8eV16gF8khLINk5j
+WgdikQcLv0ZqwaHuvRmDScs.Am
+
+--IDIRECT_SIG_END--
+--IDIRECT_SIG_BEGIN--
+Name: boardModel.xlate
+Comment: Signature of file '/tmp/pkgTempDir.d8d02l9qvd/boardModel.xlate.sha512'
+Type: IDIRECT_SIG_RSA_SHA512
+Signer: CN = iDirect_Corporate_Key_2006, C = US, ST = VA, O = iDirect, OU = CM
+.U00XebcJ/CQD0ZaXSNwIg.U7Z2Qe3AxP0JsTvBVROzSpYZl4A7.c5L9U96O43NiekxcNkBVYrlV12v
+mKVdnisysXH6ilIGkVmYOVvYI7MgFcBW68rlaGJQrzYDtuSJBMWfyBumjS0HUTbRsiYSAHaTn.ITLdK
+8JpiUPK1hMMKZR./neheMGy2ubzFYYU7NVeFZik..Gqy.e3cUr7htSpWpIwgRyYmkmE.Uszaq71ykD7
+qyqOACxMuuCPkLHoztE/btmV9WHlCY7BSqHJHOd89xODMTNv/sD/2w0YOmCST7UY.vmTqGqLzuu1cSH
+YqTX4bcKHQZrLMbdqTD6Ye0tfC
+
+--IDIRECT_SIG_END--
+--IDIRECT_SIG_BEGIN--
+Name: sw_compat
+Comment: Signature of file '/tmp/pkgTempDir.d8d02l9qvd/sw_compat.sha512'
+Type: IDIRECT_SIG_RSA_SHA512
+Signer: CN = iDirect_Corporate_Key_2006, C = US, ST = VA, O = iDirect, OU = CM
+0vI7J3lnf2B4wri7JXmTMq3.BYBt8yGFvNvB9.dmpo0GNBFVxf6X4rtwt3pGM3b2lF1TUG2jp08KEyx
+1b5x6gzuekByAYfaVg8CqQ2/8sPtfGluEtx4qYVJbyag0DQpd7n3jKCW0a9KxSdUspw3w4Jdbg6s/4t
+x9zMDX3XglatJrSBYvYBiBVgHwdBoaXySkEQA//wBVi2FDnJn6./G7SkvEbWap2GjhmTJrW0eMM/Nv/
+BfG8K/LRsUE/AuiajKhE9iPWRobb9icuXo6vXOKBPZfHwNci6W8.6DJcNR3j01/XYbtQyj/Ic2ADxOv
+a6Z.ArbKeuIYtYnvqMARi/WqDM
+
+--IDIRECT_SIG_END--
+--IDIRECT_SIG_BEGIN--
+Name: package_install.sh
+Comment: Signature of file '/tmp/pkgTempDir.d8d02l9qvd/package_install.sh.sha512'
+Type: IDIRECT_SIG_RSA_SHA512
+Signer: CN = iDirect_Corporate_Key_2006, C = US, ST = VA, O = iDirect, OU = CM
+/tNvDOaiMYetZLUgVVH5y9/TxtxpS98qeiYRx/uszOkPiIsmssevakUeoH8JNWdClVTeS1IMlcHOLsU
+7UtqfMtJS2aSmHIOo4M.EaQbNoG5UE7/.e.JJC50oChiTNFJ2Dn5hJ.ckLsHKguMNqrrGzpicJt.fGE
+rXIGDRe7x0LmkjbIR01vCMu6f2cHYqNsQ0XJAMou/35eCTw2vt3lKPTXvbUk3MPxISYP3UK4nFiRgFQ
+z.AfAWu8khmoPa8tgwvxF3K4P2hZTxhTHtnqa5J5ZtHP5.XvXvaF0UreMTJk0ASaKj0wDyb4LAxfQL4
+sLZrV78M5bImVtvXnPJigUVspk
+
+--IDIRECT_SIG_END--
+--IDIRECT_SIG_BEGIN--
+Name: image.bin
+Comment: Signature of file '/tmp/pkgTempDir.d8d02l9qvd/image.bin.sha512'
+Type: IDIRECT_SIG_RSA_SHA512
+Signer: CN = iDirect_Corporate_Key_2006, C = US, ST = VA, O = iDirect, OU = CM
+0wTqwX2dwG6yehWY8YRlfYXBLwKS7Tl2mqt9yGKp/6yFzS0jdv0mZRk3g3JSMQV4RD2OCHSeGPl4zZ7
+jcmwMzb8EUpmYyfIe2C.YX/YjeHRJ4LXWlZhT9AdYoxi2/jhvF3n2hJOk4AVPfvSrD8suI8HGuO4GSi
+c3zfSzrp77Tshfvb7mAmDOGjsD4grsRxVpEdmxbgz5UQpQ3Fy/QJEwus8Weazke.dwofO2tRavZcgji
+gAIBOy8tofkNY5y8HWGMSRBKtOX1zFvDtkdTewquNkjuq.AMiaJFfKVmuyLL.IUFlnuVka8wSUmfhLJ
+J/zhzloCfDnOqFKrOEkr875Xok
+
+--IDIRECT_SIG_END--
+--IDIRECT_SIG_BEGIN--
+Name: u-boot.img
+Comment: Signature of file '/tmp/pkgTempDir.d8d02l9qvd/u-boot.img.sha512'
+Type: IDIRECT_SIG_RSA_SHA512
+Signer: CN = iDirect_Corporate_Key_2006, C = US, ST = VA, O = iDirect, OU = CM
+/Oj5RlZIIisr67t4yDlW.bPTZ7F0UivKiLlGbfLfzSFgUdHi9CEWzcWGPEs1.In1glbJo9j2uNqAmAh
+cdOc5hm0MVAkUAdF1ucq7ib1/jh/hAlCzZUfhtUmGxNMUGiWSQE/mPTr1leeVzwQVJFljjEWbpKglE2
+a6S9Y1bJkwj0U2/MBnhnYCuSIIwxBu4v6Kq1Oyicdh/kN9bE5kU6SKqbZ.nl3J5tuyyzK2nyzHCn1Id
+Ml/TRj.j.LTzkKlKJsRVFuXnziHz7L0s8bkCe1dbe1TsBe7R.dzIjIXHfKQWNxum58T02JCc53vrhYH
+DIafn7hGgh6iIHeIXX3UuTGVUb
+
+--IDIRECT_SIG_END--
+--IDIRECT_SIG_BEGIN--
+Name: package_summary.xml
+Comment: Signature of file '/tmp/pkgTempDir.d8d02l9qvd/package_summary.xml.sha512'
+Type: IDIRECT_SIG_RSA_SHA512
+Signer: CN = iDirect_Corporate_Key_2006, C = US, ST = VA, O = iDirect, OU = CM
+0elHBr/udN/lwmTPiCxwzkvxu1l7sr.MmGRep0GNOyPFOP93ORpHlzDGZ2jqm6fjTqkrOgA.d4.SdLe
+eZON/DpqdjM990bHs78sNjpI3Dfb5HUAtYw/VxgbFkP7eDIZhsWP7k79U9TOl.YOXBzvA3xUyzdB17v
+1brwUApalh0JGLWa5KEQlc2B4BGiqxgo/pwKHzx7cTqmE0W.vF.rCVTwMZU3bAC66zH3d7ZHABAXzoH
+Hfl6vOYxeuP4/5C.aVe7u3wAcsRXSLMw6q/WBgL39s0eUJAc.rjSfGstVt3k2RzsHed24pKvPboxQU5
+LqqCroqUxZ8aH5pCcAWwtYvWAn
+
+--IDIRECT_SIG_END--
+--IDIRECT_SIG_BEGIN--
+Name: ste6903.rbf.mkimage.bz2
+Comment: Signature of file '/tmp/pkgTempDir.d8d02l9qvd/ste6903.rbf.mkimage.bz2.sha512'
+Type: IDIRECT_SIG_RSA_SHA512
+Signer: CN = iDirect_Corporate_Key_2006, C = US, ST = VA, O = iDirect, OU = CM
+.TCo2IhqgycvOsjzpQkHwdppyf34JjKQxms/vqEcHZgu51tne1O1sWZnPdmAdK4ImdgQpfAvfhDC.96
+lMK4N9RGiq3nYkceU40RX.U08WTtN25oMm4qotxN0U9v.H.o.Tpc96Xy/zDM3lXjYjJAsSLfLP.TOSg
+fACXy8Zc4h3CVl9vDAfTfNeYOiRvNgCgmK9.DZ4lLInP7JcPFP6qW.Xv4OEt0YiZjh9hb/3F/mnGYKd
+OAoAr60X0a2SRHeQu9jgq/ryM1uBUAk9yBTmPUvnu.HdhfKbsFaHomVOd0p5EMEhvdGP4H37G1sOoRl
+0oFGMJOa9i1y/L4T3URuDWa87X
+
+--IDIRECT_SIG_END--

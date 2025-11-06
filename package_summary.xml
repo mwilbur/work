@@ -1,0 +1,34 @@
+<package_summary>
+	<name>mdm251x_rootfs</name>
+	<content_type>rootfs</content_type>
+	<code_version>5.2.0.0</code_version>
+	<build_number>29231</build_number>
+	<comment>Full runtime and applications</comment>
+	<creation_info>
+		<date>2025.11.06-13:37:50</date>
+		<company>iDirect</company>
+		<user>root</user>
+		<host>bld-us-e1c-5201.idirect.net</host>
+		<branch>develop</branch>
+		<filename>mdm251x_rootfs_urt_5.2.0.0-29231.pkg</filename>
+	</creation_info>
+	<target>
+		<hardware_family>mdm251x</hardware_family>
+		<software_family>mdm251x</software_family>
+		<product_group>URT</product_group>
+	</target>
+	<manifest>
+		<file>postinstall.sh</file>
+		<file>version</file>
+		<file>updateuboot.sh</file>
+		<file>idirect-release</file>
+		<file>install_file_map</file>
+		<file>boardModel.xlate</file>
+		<file>sw_compat</file>
+		<file>package_install.sh</file>
+		<file>image.bin</file>
+		<file>u-boot.img</file>
+		<file>package_summary.xml</file>
+		<file>ste6903.rbf.mkimage.bz2</file>
+	</manifest>
+</package_summary>
